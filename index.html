@@ -1,0 +1,493 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adithya Kiran | Data Analyst Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0d0d0d;
+    color: white;
+}
+
+/* NAVBAR */
+header {
+    background: #151515;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid #e50914;
+}
+
+.logo {
+    color: #ff3030;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff3030;
+}
+
+/* HOME */
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+}
+
+.home-content h3 {
+    color: #ff4545;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.home-content h2 {
+    color: #ff3030;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: #cccccc;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: #e50914;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: #e50914;
+}
+
+/* COMMON SECTION */
+section {
+    padding: 75px 10%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 45px;
+}
+
+.heading span {
+    color: #ff3030;
+}
+
+/* ABOUT */
+.about {
+    background: #151515;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-content p {
+    color: #ccc;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+/* EDUCATION */
+.education-box {
+    background: #191919;
+    border-left: 4px solid #e50914;
+    padding: 25px;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 8px;
+}
+
+.education-box h3 {
+    color: #ff4545;
+    margin-bottom: 12px;
+}
+
+.education-box p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+/* SKILLS */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.skill-box {
+    background: #191919;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    border-color: #ff3030;
+    transform: translateY(-5px);
+}
+
+.skill-box h3 {
+    color: #ff4545;
+}
+
+/* PROJECTS */
+.projects {
+    background: #151515;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.project-box {
+    background: #202020;
+    padding: 30px 22px;
+    border-radius: 10px;
+    border-bottom: 3px solid #e50914;
+    transition: 0.3s;
+}
+
+.project-box:hover {
+    transform: translateY(-7px);
+    background: #292020;
+}
+
+.project-box h3 {
+    color: #ff4545;
+    margin-bottom: 15px;
+}
+
+.project-box p {
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.project-box a {
+    display: inline-block;
+    color: white;
+    background: #e50914;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+}
+
+.project-box a:hover {
+    background: white;
+    color: #e50914;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #151515;
+    text-align: center;
+    padding: 25px;
+    border-top: 2px solid #e50914;
+    color: #aaa;
+}
+
+footer span {
+    color: #ff3030;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .home-content h2 {
+        font-size: 23px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">ADITHYA.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+    <div class="home-content">
+        <h3>HELLO, WELCOME TO MY PORTFOLIO</h3>
+
+        <h1>I'm Adithya Kiran</h1>
+
+        <h2>Aspiring Data Analyst</h2>
+
+        <p>
+            A passionate Data Analyst with a B.Com (ISM) degree.
+            Interested in transforming raw data into meaningful
+            insights using Python, NumPy, Pandas, Matplotlib,
+            MySQL and Microsoft Excel.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Projects</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <div class="about-content">
+        <p>
+            Hello! I'm Adithya Kiran, an aspiring Data Analyst
+            who is passionate about data analysis and visualization.
+
+            I completed my B.Com (Information Systems Management)
+            in 2022.
+
+            I have knowledge of Python, NumPy, Pandas,
+            Matplotlib, MySQL and Microsoft Excel.
+
+            I enjoy working with data, identifying patterns,
+            analyzing information and presenting meaningful
+            insights to support business decisions.
+
+            My goal is to grow as a Data Analyst and continuously
+            improve my technical and analytical skills.
+        </p>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="education-box">
+        <h3>Bachelor of Commerce (B.Com)</h3>
+        <p>
+            Specialization: Information Systems Management (ISM)
+            <br>
+            Status: Completed
+            <br>
+            Year: 2022
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="about">
+    <h2 class="heading">Technical <span>Skills</span></h2>
+
+    <div class="skills-container">
+
+        <div class="skill-box">
+            <h3>Python</h3>
+            <p>Programming & Data Analysis</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>NumPy</h3>
+            <p>Numerical Computing</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>Pandas</h3>
+            <p>Data Manipulation</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>Matplotlib</h3>
+            <p>Data Visualization</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>MySQL</h3>
+            <p>Database Management & SQL</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>Microsoft Excel</h3>
+            <p>Spreadsheet & Data Analysis</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="project-container">
+
+        <div class="project-box">
+            <h3>Python Projects</h3>
+            <p>
+                Python programming practice and projects
+                demonstrating programming knowledge.
+            </p>
+            <a href="https://github.com/adithya-2610/PYTHON"
+               target="_blank">View Project</a>
+        </div>
+
+        <div class="project-box">
+            <h3>Matplotlib Projects</h3>
+            <p>
+                Data visualization projects using Matplotlib
+                charts and graphs.
+            </p>
+            <a href="https://github.com/adithya-2610/matplotlib"
+               target="_blank">View Project</a>
+        </div>
+
+        <div class="project-box">
+            <h3>NumPy Projects</h3>
+            <p>
+                Numerical computing and array manipulation
+                using NumPy.
+            </p>
+            <a href="https://github.com/adithya-2610/numpy"
+               target="_blank">View Project</a>
+        </div>
+
+        <div class="project-box">
+            <h3>Pandas Projects</h3>
+            <p>
+                Data cleaning, manipulation and analysis
+                using Pandas.
+            </p>
+            <a href="https://github.com/adithya-2610/pandas"
+               target="_blank">View Project</a>
+        </div>
+
+        <div class="project-box">
+            <h3>MySQL Projects</h3>
+            <p>
+                SQL queries, database operations
+                and data management.
+            </p>
+            <a href="https://github.com/adithya-2610/mysql"
+               target="_blank">View Project</a>
+        </div>
+
+        <div class="project-box">
+            <h3>Excel Projects</h3>
+            <p>
+                Spreadsheet analysis and data
+                handling using Microsoft Excel.
+            </p>
+            <a href="https://github.com/adithya-2610/EXCEL"
+               target="_blank">View Project</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <p>Thank you for visiting my portfolio!</p>
+
+    <p>Let's connect and explore opportunities in Data Analytics.</p>
+
+    <a href="https://github.com/adithya-2610"
+       target="_blank" class="btn">
+       Visit My GitHub
+    </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>
+        Copyright &copy; 2026
+        <span>Adithya Kiran</span>.
+        All Rights Reserved.
+    </p>
+</footer>
+
+</body>
+</html>
